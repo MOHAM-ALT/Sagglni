@@ -225,7 +225,7 @@ classifyField(field) {
   Returns: {
     fieldType: 'firstName|lastName|email|phone|date|etc',
     confidence: 0.95,
-    suggestedData: 'Mohammed'
+    suggestedData: 'Sample'
   }
 }
 ```
@@ -382,27 +382,27 @@ transformPhone(phone) {
 **Date Transformation**:
 ```javascript
 transformDate(date, targetFormat) {
-  Input: "04/29/1997", targetFormat: "DD/MM/YYYY"
+  Input: "01/15/1990", targetFormat: "DD/MM/YYYY"
   
   Process:
   1. Parse any date format
   2. Extract day, month, year
   3. Reformat to target format
   
-  Returns: "29/04/1997"
+  Returns: "15/01/1990"
 }
 ```
 
 **Name Transformation**:
 ```javascript
 transformName(name) {
-  Input: "MOHAMMED ABDULLAH AL-QAHTANI"
+  Input: "SAMPLE TEST AL-USER"
   
   Process:
   1. Proper case each word
   2. Handle hyphens correctly
   
-  Returns: "Mohammed Abdullah Al-Qahtani"
+  Returns: "Sample Test Al-User"
 }
 ```
 
@@ -473,9 +473,9 @@ chrome.storage.local.get() returns: {
       id: "app-001",
       profileId: "uuid-1",
       dateApplied: "2025-11-28T14:30:00Z",
-      website: "nakilat.com",
-      jobTitle: "Talent Acquisition Specialist",
-      formUrl: "https://nakilat.com/apply/xyz",
+      website: "careers.example.com",
+      jobTitle: "Example Job Title",
+      formUrl: "https://careers.example.com/apply/xyz",
       status: "submitted|draft|in_progress",
       fieldsAnalyzed: 25,
       fieldsFilled: 23,
@@ -592,10 +592,10 @@ await storageManager.importProfileData(jsonData)
   dateApplied: "ISO 8601 timestamp",
   
   formInfo: {
-    websiteUrl: "https://nakilat.com",
-    jobTitle: "Talent Acquisition Specialist",
-    jobUrl: "https://nakilat.com/jobs/xyz",
-    companyName: "Nakilat"
+    websiteUrl: "https://careers.example.com",
+    jobTitle: "Example Job Title",
+    jobUrl: "https://careers.example.com/jobs/xyz",
+    companyName: "Example Employer"
   },
   
   fillResult: {
@@ -608,8 +608,8 @@ await storageManager.importProfileData(jsonData)
     details: [
       {
         fieldName: "firstName",
-        userValue: "Mohammed",
-        transformedValue: "Mohammed",
+        userValue: "Sample",
+        transformedValue: "Sample",
         status: "filled|skipped|failed",
         notes: ""
       },
@@ -632,8 +632,8 @@ await storageManager.importProfileData(jsonData)
 ```
 Step 1: User Enters Basic Info
   Input:
-  - First Name: "Mohammed"
-  - Last Name: "Al-Namlan"
+  - First Name: "Sample"
+  - Last Name: "User"
   - Email: "user@example.sa"
   - Phone: "+966500000000"
   ↓

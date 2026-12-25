@@ -102,33 +102,33 @@ interface Profile {
 interface ProfileData {
   // SECTION 1: PERSONAL INFORMATION
   personalInfo: {
-    firstName: string;                 // "Mohammed"
-    lastName: string;                  // "Al-Namlan"
-    middleName?: string;               // "Abdullah" (optional)
+    firstName: string;                 // "Sample"
+    lastName: string;                  // "User"
+    middleName?: string;               // "Test" (optional)
     email: string;                     // "user@example.sa"
     phone: string;                     // "+966500000000"
     alternatePhone?: string;           // Secondary phone
-    dateOfBirth: string;               // "1997-04-29" (YYYY-MM-DD)
+    dateOfBirth: string;               // "1990-01-15" (YYYY-MM-DD)
     gender?: "Male" | "Female" | "Other" | "Prefer not to say";
     maritalStatus?: "Single" | "Married" | "Divorced" | "Widowed";
     nationality: string;               // "Saudi Arabia"
     countryOfResidence: string;        // "Saudi Arabia"
     city: string;                      // "Riyadh"
     address?: string;                  // Full address
-    postalCode?: string;               // "11223"
+    postalCode?: string;               // "12345"
   };
 
   // SECTION 2: EDUCATION
   education: Array<{
     id: string;                        // UUID for this entry
     degree: string;                    // "Bachelor's", "Master's", "Diploma"
-    field: string;                     // "Information Science"
-    university: string;                // "King Saud University"
+    field: string;                     // "Computer Science"
+    university: string;                // "Example University"
     country: string;                   // "Saudi Arabia"
     city?: string;                     // Optional
-    graduationYear: number;            // 2023
-    startYear?: number;                // 2019
-    gpa?: string;                      // "3.21/5.0"
+    graduationYear: number;            // 2012
+    startYear?: number;                // 2008
+    gpa?: string;                      // "3.50/5.0"
     stillAttending: boolean;           // false
     additionalInfo?: string;           // Free text notes
   }>;
@@ -136,26 +136,26 @@ interface ProfileData {
   // SECTION 3: WORK EXPERIENCE
   experience: Array<{
     id: string;                        // UUID
-    jobTitle: string;                  // "Operations Manager"
-    company: string;                   // "Secu Company"
-    industry?: string;                 // "Security & Events"
-    startDate: string;                 // "2024-01" (YYYY-MM)
-    endDate?: string;                  // "2025-05" or "Present"
-    duration: string;                  // "1 year 5 months"
+    jobTitle: string;                  // "Example Title"
+    company: string;                   // "Example Company"
+    industry?: string;                 // "Example Industry"
+    startDate: string;                 // "2013-01" (YYYY-MM)
+    endDate?: string;                  // "2015-06" or "Present"
+    duration: string;                  // "2 years 5 months"
     currentlyWorking: boolean;         // true or false
     typeOfBusiness?: string;           // "Private Sector"
     description: string;               // Job description
     
     responsibilities: string[];        // Array of key responsibilities
     // [
-    //   "Recruited and trained 1,900+ security personnel",
-    //   "Managed large-scale international events"
+    //   "Recruited and trained new team members",
+    //   "Coordinated team schedules"
     // ]
     
     achievements: string[];            // Array of achievements
     // [
-    //   "Achieved 95% recruitment targets within deadlines",
-    //   "Zero security incidents across all events"
+    //   "Met quarterly targets",
+    //   "Improved team reporting"
     // ]
     
     reportingTo?: string;              // "Director of Operations"
@@ -183,9 +183,9 @@ interface ProfileData {
   // SECTION 6: CERTIFICATIONS & LICENSES
   certifications: Array<{
     id: string;                        // UUID
-    name: string;                      // "HR Management Diploma"
-    issuer: string;                    // "Saudi Public Administration Institute"
-    year: number;                      // 2023
+    name: string;                      // "Example Certificate"
+    issuer: string;                    // "Example Institute"
+    year: number;                      // 2012
     expirationYear?: number;           // null if doesn't expire
     credentialId?: string;             // Certificate ID
     credentialUrl?: string;            // Link to verify
@@ -193,7 +193,7 @@ interface ProfileData {
 
   // SECTION 7: WORK PREFERENCES
   workPreferences: {
-    targetPositions: string[];         // ["HR Officer", "Operations Manager"]
+    targetPositions: string[];         // ["Example Role", "Example Title"]
     preferredIndustries: string[];     // ["Technology", "Finance"]
     willingToRelocate: boolean;        // true
     relocationCountries?: string[];    // ["Saudi Arabia", "UAE"]
@@ -224,7 +224,7 @@ interface ProfileData {
 
   // SECTION 9: ADDITIONAL INFORMATION
   additionalInfo: {
-    hobbies?: string[];                // ["Swimming", "Reading"]
+    hobbies?: string[];                // ["Reading", "Hiking"]
     volunteerWork?: string;            // Description or "None"
     awardsAndRecognition?: string[];   // ["Perfect safety record"]
     publications?: string[];           // Academic or professional papers
@@ -244,11 +244,11 @@ interface ProfileData {
   "version": "1.0",
   "data": {
     "personalInfo": {
-      "firstName": "Mohammed",
-      "lastName": "Al-Namlan",
+      "firstName": "Sample",
+      "lastName": "User",
       "email": "user@example.sa",
       "phone": "+966500000000",
-      "dateOfBirth": "1997-04-29",
+      "dateOfBirth": "1990-01-15",
       "gender": "Male",
       "maritalStatus": "Single",
       "nationality": "Saudi Arabia",
@@ -259,24 +259,24 @@ interface ProfileData {
       {
         "id": "edu-001",
         "degree": "Bachelor's",
-        "field": "Information Science",
-        "university": "King Saud University",
+        "field": "Computer Science",
+        "university": "Example University",
         "country": "Saudi Arabia",
-        "graduationYear": 2023,
-        "gpa": "3.21/5.0"
+        "graduationYear": 2012,
+        "gpa": "3.50/5.0"
       }
     ],
     "experience": [
       {
         "id": "exp-001",
-        "jobTitle": "Operations Manager",
-        "company": "Secu Company",
-        "startDate": "2024-01",
-        "endDate": "2025-05",
+        "jobTitle": "Example Title",
+        "company": "Example Company",
+        "startDate": "2013-01",
+        "endDate": "2015-06",
         "currentlyWorking": false,
-        "description": "Managed security operations",
-        "responsibilities": ["Recruit personnel", "Manage logistics"],
-        "achievements": ["95% targets achieved"],
+        "description": "Example job description",
+        "responsibilities": ["Example responsibility A", "Example responsibility B"],
+        "achievements": ["Example achievement"],
         "locationCountry": "Saudi Arabia"
       }
     ],
@@ -291,7 +291,7 @@ interface ProfileData {
       }
     ],
     "workPreferences": {
-      "targetPositions": ["HR Officer", "Operations Manager"],
+      "targetPositions": ["Example Role", "Example Title"],
       "willingToRelocate": true,
       "willingToTravel": true,
       "maxTravelPercentage": 80
@@ -319,12 +319,12 @@ interface ApplicationRecord {
   
   // Form Information
   formInfo: {
-    websiteUrl: string;                // "https://nakilat.com"
-    jobTitle: string;                  // "Talent Acquisition Specialist"
+    websiteUrl: string;                // "https://careers.example.com"
+    jobTitle: string;                  // "Example Job Title"
     jobUrl: string;                    // Full job posting URL
-    companyName: string;               // "Nakilat"
-    industry?: string;                 // "Maritime"
-    location?: string;                 // "Doha, Qatar"
+    companyName: string;               // "Example Employer"
+    industry?: string;                 // "Example Industry"
+    location?: string;                 // "Example City"
   };
   
   // Fill Results
@@ -373,12 +373,12 @@ interface ApplicationRecord {
   "profileId": "uuid-12345",
   "dateApplied": "2025-11-28T14:30:00Z",
   "formInfo": {
-    "websiteUrl": "https://nakilat.com",
-    "jobTitle": "Talent Acquisition Specialist",
-    "jobUrl": "https://nakilat.com/jobs/xyz123",
-    "companyName": "Nakilat",
-    "industry": "Maritime",
-    "location": "Doha, Qatar"
+    "websiteUrl": "https://careers.example.com",
+    "jobTitle": "Example Job Title",
+    "jobUrl": "https://careers.example.com/jobs/xyz123",
+    "companyName": "Example Employer",
+    "industry": "Example Industry",
+    "location": "Example City"
   },
   "fillResult": {
     "totalFields": 25,
@@ -390,8 +390,8 @@ interface ApplicationRecord {
       {
         "fieldName": "first_name",
         "detectedType": "firstName",
-        "userValue": "Mohammed",
-        "transformedValue": "Mohammed",
+        "userValue": "Sample",
+        "transformedValue": "Sample",
         "status": "filled",
         "confidence": 0.95
       }
@@ -628,7 +628,7 @@ interface FormAnalysisResult {
 {
   "analysisId": "analysis-001",
   "timestamp": "2025-11-28T14:30:00Z",
-  "pageUrl": "https://nakilat.com/apply",
+  "pageUrl": "https://careers.example.com/apply",
   "form": {
     "elementCount": 25,
     "formAction": "/api/applications",
@@ -647,7 +647,7 @@ interface FormAnalysisResult {
       "required": true,
       "visible": true,
       "suggestion": {
-        "value": "Mohammed",
+        "value": "Sample",
         "source": "profile_match",
         "confidence": 1.0
       }
@@ -731,7 +731,7 @@ interface TransformationResponse {
   "data": {
     "fieldName": "dateOfBirth",
     "detectedType": "dateOfBirth",
-    "userValue": "04/29/1997",
+    "userValue": "01/15/1990",
     "targetFormat": "DD/MM/YYYY"
   },
   "options": {
@@ -749,8 +749,8 @@ interface TransformationResponse {
   "requestId": "trans-001",
   "success": true,
   "result": {
-    "transformedValue": "29/04/1997",
-    "originalValue": "04/29/1997",
+    "transformedValue": "15/01/1990",
+    "originalValue": "01/15/1990",
     "transformationMethod": "rules",
     "confidence": 0.99
   },
