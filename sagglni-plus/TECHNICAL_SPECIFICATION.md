@@ -367,7 +367,7 @@ async transformData(userValue, fieldType, fieldFormat) {
 **Phone Number Transformation**:
 ```javascript
 transformPhone(phone) {
-  Input: "+966540601467"
+  Input: "+966500000000"
   
   Rules:
   1. Remove all special chars except +
@@ -375,7 +375,7 @@ transformPhone(phone) {
   3. If starts with 00: replace with +
   4. If 9 digits starting with 5: add +966
   
-  Returns: "+966540601467"
+  Returns: "+966500000000"
 }
 ```
 
@@ -409,13 +409,13 @@ transformName(name) {
 **Email Transformation**:
 ```javascript
 transformEmail(email) {
-  Input: "  Mohammed.Alnamlan@Gmail.COM  "
+  Input: "  User@Example.SA  "
   
   Process:
   1. Trim whitespace
   2. Convert to lowercase
   
-  Returns: "mohammed.alnamlan@gmail.com"
+  Returns: "user@example.sa"
 }
 ```
 
@@ -426,7 +426,7 @@ transformEmail(email) {
 You are a data transformation assistant.
 Convert the following data to match form requirements:
 
-User Data: "+966540601467"
+User Data: "+966500000000"
 Field Type: Phone Number
 Field Format: (###) ###-#### with country code
 Field Context: Saudi Arabia
@@ -445,7 +445,7 @@ POST http://localhost:11434/api/generate
 }
 
 Response: {
-  "response": "(966) 540-601-467"
+  "response": "(966) 500-000-000"
 }
 ```
 
@@ -634,8 +634,8 @@ Step 1: User Enters Basic Info
   Input:
   - First Name: "Mohammed"
   - Last Name: "Al-Namlan"
-  - Email: "mohammed.alnamlan.q@gmail.com"
-  - Phone: "+966540601467"
+  - Email: "user@example.sa"
+  - Phone: "+966500000000"
   ↓
 
 Step 2: Generate Interview Prompt
@@ -959,13 +959,13 @@ Content-Type: application/json
 
 {
   "model": "neural-chat",
-  "prompt": "Transform this phone: +966540601467",
+  "prompt": "Transform this phone: +966500000000",
   "stream": false
 }
 
 Response:
 {
-  "response": "(966) 540-601-467",
+  "response": "(966) 500-000-000",
   "model": "neural-chat",
   "created_at": "2025-11-28T10:00:00Z",
   "done": true
@@ -978,14 +978,14 @@ POST http://localhost:8000/v1/completions
 Content-Type: application/json
 
 {
-  "prompt": "Transform this phone: +966540601467",
+  "prompt": "Transform this phone: +966500000000",
   "max_tokens": 50
 }
 
 Response:
 {
   "choices": [{
-    "text": "(966) 540-601-467"
+    "text": "(966) 500-000-000"
   }]
 }
 ```

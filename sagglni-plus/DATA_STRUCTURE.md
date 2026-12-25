@@ -105,8 +105,8 @@ interface ProfileData {
     firstName: string;                 // "Mohammed"
     lastName: string;                  // "Al-Namlan"
     middleName?: string;               // "Abdullah" (optional)
-    email: string;                     // "mohammed.alnamlan.q@gmail.com"
-    phone: string;                     // "+966540601467"
+    email: string;                     // "user@example.sa"
+    phone: string;                     // "+966500000000"
     alternatePhone?: string;           // Secondary phone
     dateOfBirth: string;               // "1997-04-29" (YYYY-MM-DD)
     gender?: "Male" | "Female" | "Other" | "Prefer not to say";
@@ -246,8 +246,8 @@ interface ProfileData {
     "personalInfo": {
       "firstName": "Mohammed",
       "lastName": "Al-Namlan",
-      "email": "mohammed.alnamlan.q@gmail.com",
-      "phone": "+966540601467",
+      "email": "user@example.sa",
+      "phone": "+966500000000",
       "dateOfBirth": "1997-04-29",
       "gender": "Male",
       "maritalStatus": "Single",
