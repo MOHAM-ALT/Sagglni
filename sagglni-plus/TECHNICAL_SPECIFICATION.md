@@ -225,7 +225,7 @@ classifyField(field) {
   Returns: {
     fieldType: 'firstName|lastName|email|phone|date|etc',
     confidence: 0.95,
-    suggestedData: 'Mohammed'
+    suggestedData: 'Sample'
   }
 }
 ```
@@ -367,7 +367,7 @@ async transformData(userValue, fieldType, fieldFormat) {
 **Phone Number Transformation**:
 ```javascript
 transformPhone(phone) {
-  Input: "+966540601467"
+  Input: "+966500000000"
   
   Rules:
   1. Remove all special chars except +
@@ -375,47 +375,47 @@ transformPhone(phone) {
   3. If starts with 00: replace with +
   4. If 9 digits starting with 5: add +966
   
-  Returns: "+966540601467"
+  Returns: "+966500000000"
 }
 ```
 
 **Date Transformation**:
 ```javascript
 transformDate(date, targetFormat) {
-  Input: "04/29/1997", targetFormat: "DD/MM/YYYY"
+  Input: "01/15/1990", targetFormat: "DD/MM/YYYY"
   
   Process:
   1. Parse any date format
   2. Extract day, month, year
   3. Reformat to target format
   
-  Returns: "29/04/1997"
+  Returns: "15/01/1990"
 }
 ```
 
 **Name Transformation**:
 ```javascript
 transformName(name) {
-  Input: "MOHAMMED ABDULLAH AL-QAHTANI"
+  Input: "SAMPLE TEST AL-USER"
   
   Process:
   1. Proper case each word
   2. Handle hyphens correctly
   
-  Returns: "Mohammed Abdullah Al-Qahtani"
+  Returns: "Sample Test Al-User"
 }
 ```
 
 **Email Transformation**:
 ```javascript
 transformEmail(email) {
-  Input: "  Mohammed.Alnamlan@Gmail.COM  "
+  Input: "  User@Example.SA  "
   
   Process:
   1. Trim whitespace
   2. Convert to lowercase
   
-  Returns: "mohammed.alnamlan@gmail.com"
+  Returns: "user@example.sa"
 }
 ```
 
@@ -426,7 +426,7 @@ transformEmail(email) {
 You are a data transformation assistant.
 Convert the following data to match form requirements:
 
-User Data: "+966540601467"
+User Data: "+966500000000"
 Field Type: Phone Number
 Field Format: (###) ###-#### with country code
 Field Context: Saudi Arabia
@@ -445,7 +445,7 @@ POST http://localhost:11434/api/generate
 }
 
 Response: {
-  "response": "(966) 540-601-467"
+  "response": "(966) 500-000-000"
 }
 ```
 
@@ -473,9 +473,9 @@ chrome.storage.local.get() returns: {
       id: "app-001",
       profileId: "uuid-1",
       dateApplied: "2025-11-28T14:30:00Z",
-      website: "nakilat.com",
-      jobTitle: "Talent Acquisition Specialist",
-      formUrl: "https://nakilat.com/apply/xyz",
+      website: "careers.example.com",
+      jobTitle: "Example Job Title",
+      formUrl: "https://careers.example.com/apply/xyz",
       status: "submitted|draft|in_progress",
       fieldsAnalyzed: 25,
       fieldsFilled: 23,
@@ -592,10 +592,10 @@ await storageManager.importProfileData(jsonData)
   dateApplied: "ISO 8601 timestamp",
   
   formInfo: {
-    websiteUrl: "https://nakilat.com",
-    jobTitle: "Talent Acquisition Specialist",
-    jobUrl: "https://nakilat.com/jobs/xyz",
-    companyName: "Nakilat"
+    websiteUrl: "https://careers.example.com",
+    jobTitle: "Example Job Title",
+    jobUrl: "https://careers.example.com/jobs/xyz",
+    companyName: "Example Employer"
   },
   
   fillResult: {
@@ -608,8 +608,8 @@ await storageManager.importProfileData(jsonData)
     details: [
       {
         fieldName: "firstName",
-        userValue: "Mohammed",
-        transformedValue: "Mohammed",
+        userValue: "Sample",
+        transformedValue: "Sample",
         status: "filled|skipped|failed",
         notes: ""
       },
@@ -632,10 +632,10 @@ await storageManager.importProfileData(jsonData)
 ```
 Step 1: User Enters Basic Info
   Input:
-  - First Name: "Mohammed"
-  - Last Name: "Al-Namlan"
-  - Email: "mohammed.alnamlan.q@gmail.com"
-  - Phone: "+966540601467"
+  - First Name: "Sample"
+  - Last Name: "User"
+  - Email: "user@example.sa"
+  - Phone: "+966500000000"
   ↓
 
 Step 2: Generate Interview Prompt
@@ -959,13 +959,13 @@ Content-Type: application/json
 
 {
   "model": "neural-chat",
-  "prompt": "Transform this phone: +966540601467",
+  "prompt": "Transform this phone: +966500000000",
   "stream": false
 }
 
 Response:
 {
-  "response": "(966) 540-601-467",
+  "response": "(966) 500-000-000",
   "model": "neural-chat",
   "created_at": "2025-11-28T10:00:00Z",
   "done": true
@@ -978,14 +978,14 @@ POST http://localhost:8000/v1/completions
 Content-Type: application/json
 
 {
-  "prompt": "Transform this phone: +966540601467",
+  "prompt": "Transform this phone: +966500000000",
   "max_tokens": 50
 }
 
 Response:
 {
   "choices": [{
-    "text": "(966) 540-601-467"
+    "text": "(966) 500-000-000"
   }]
 }
 ```

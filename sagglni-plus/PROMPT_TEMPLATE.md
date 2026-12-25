@@ -48,7 +48,7 @@ Phone: {{PHONE}}
 - (e.g., Bachelor's Degree, Master's Degree, Diploma, High School, etc.)
 
 **Q1.2**: What **field/major** did you study?
-- (e.g., Information Science, Business Administration, Mechanical Engineering, etc.)
+- (e.g., Computer Science, Business Administration, Mechanical Engineering, etc.)
 
 **Q1.3**: From which **university/institution** did you graduate?
 - (Full name of the institution)
@@ -57,12 +57,12 @@ Phone: {{PHONE}}
 - (e.g., 2023, June 2024, etc.)
 
 **Q1.5**: What was your **GPA/Grade** (if available)?
-- (e.g., 3.21/5.0, 85%, A+, etc.)
+- (e.g., 3.50/5.0, 85%, A+, etc.)
 - (Write "Not Available" if not applicable)
 
 **Q1.6**: Do you have **any other degrees or diplomas**?
 - (List all diplomas, certificates, additional degrees)
-- (e.g., "HR Management Diploma from Saudi Public Administration Institute, 2019-2023")
+- (e.g., "Example Diploma from Example Institute, 2013-2014")
 
 **Q1.7**: Are you currently **studying or in school**?
 - (Yes/No, and if yes, what are you studying?)
@@ -74,7 +74,7 @@ Phone: {{PHONE}}
 > Tell me about all your previous and current jobs.
 
 **Q2.1**: What is your **current job title** or most recent job title?
-- (e.g., Operations Manager, HR Officer, Data Analyst, etc.)
+- (e.g., Sales Representative, Accountant, Data Analyst, etc.)
 
 **Q2.2**: What **company/organization** are/were you working for?
 - (Current or most recent company name)
@@ -84,7 +84,7 @@ Phone: {{PHONE}}
 
 **Q2.4**: What are/were your **main responsibilities**?
 - (List 3-5 key responsibilities)
-- (e.g., "Managed 1,900 personnel, coordinated logistics, handled compliance")
+- (e.g., "Managed a team of 10, coordinated schedules, handled reporting")
 
 **Q2.5**: What are/were your **major achievements** in this role?
 - (List specific achievements with numbers if possible)
@@ -117,7 +117,7 @@ Phone: {{PHONE}}
 
 **Q3.4**: Do you have any **certifications or licenses**?
 - (List all professional certifications and licenses you hold)
-- (e.g., "HR Management Diploma, Six Sigma Certification, etc.")
+- (e.g., "Example Certificate, Six Sigma Certification, etc.")
 
 ---
 
@@ -127,7 +127,7 @@ Phone: {{PHONE}}
 
 **Q4.1**: What **job titles** are you interested in?
 - (List 3-5 positions you want to apply for)
-- (e.g., "HR Officer, HR Specialist, Operations Manager")
+- (e.g., "Accountant, Financial Analyst, Data Analyst")
 
 **Q4.2**: What **industries or sectors** interest you?
 - (e.g., Technology, Finance, Logistics, Healthcare, etc.)
@@ -208,17 +208,17 @@ Phone: {{PHONE}}
   "education": [
     {
       "degree": "Bachelor's",
-      "field": "Information Science",
-      "university": "King Saud University",
-      "graduationYear": 2023,
-      "gpa": "3.21/5.0",
-      "additionalInfo": "Specialization: Records Management & Electronic Storage"
+      "field": "Computer Science",
+      "university": "Example University",
+      "graduationYear": 2012,
+      "gpa": "3.50/5.0",
+      "additionalInfo": "Specialization: Example Track"
     },
     {
       "degree": "Diploma",
-      "field": "HR Management",
-      "university": "Saudi Public Administration Institute",
-      "graduationYear": 2023,
+      "field": "Business Administration",
+      "university": "Example Institute",
+      "graduationYear": 2012,
       "gpa": "N/A",
       "additionalInfo": ""
     }
@@ -226,38 +226,38 @@ Phone: {{PHONE}}
   
   "experience": [
     {
-      "jobTitle": "Operations Manager",
-      "company": "Secu Company",
-      "startDate": "2024",
-      "endDate": "2025",
-      "duration": "1 year",
+      "jobTitle": "Example Title",
+      "company": "Example Company",
+      "startDate": "2013",
+      "endDate": "2015",
+      "duration": "2 years",
       "responsibilities": [
-        "Recruited, trained, and deployed 1,900+ security personnel",
-        "Managed large-scale international events logistics",
-        "Coordinated international delegates and operations"
+        "Recruited and trained new team members",
+        "Planned weekly team schedules",
+        "Prepared monthly reports"
       ],
       "achievements": [
-        "95% recruitment targets achieved within deadlines",
-        "100% personnel deployment rate",
-        "Zero security incidents across all events",
-        "Developed automated employee tracking systems"
+        "Met quarterly targets",
+        "Reduced onboarding time",
+        "Improved team reporting",
+        "Built a simple tracking spreadsheet"
       ]
     },
     {
-      "jobTitle": "International Guest Operations Manager",
-      "company": "Aone Company",
-      "startDate": "2025",
+      "jobTitle": "Example Senior Title",
+      "company": "Example Company B",
+      "startDate": "2015",
       "endDate": "Present",
       "duration": "Ongoing",
       "responsibilities": [
-        "Manage logistics for 500+ international delegates",
-        "Coordinate visa and registration processes",
-        "Ensure smooth guest arrival and accommodation"
+        "Lead a small team",
+        "Coordinate registration processes",
+        "Handle customer requests"
       ],
       "achievements": [
-        "100% arrival rate with zero delays",
-        "Implemented fraud prevention system for visa applications",
-        "Reduced processing time by 60% through digital optimization"
+        "Example achievement A",
+        "Example achievement B",
+        "Example achievement C"
       ]
     }
   ],
@@ -300,32 +300,32 @@ Phone: {{PHONE}}
   
   "certifications": [
     {
-      "name": "HR Management Diploma",
-      "issuer": "Saudi Public Administration Institute",
-      "year": 2023,
+      "name": "Example Certificate",
+      "issuer": "Example Institute",
+      "year": 2014,
       "expirationYear": "N/A"
     },
     {
-      "name": "Distinguished Service Operations & Executive Relations",
-      "issuer": "Al Rajhi Bank",
-      "year": 2023,
+      "name": "Example Course",
+      "issuer": "Example Training Provider",
+      "year": 2016,
       "expirationYear": "N/A"
     }
   ],
   
   "workPreferences": {
     "targetPositions": [
-      "HR Officer",
-      "Operations Manager",
-      "HR Specialist",
-      "Administrative Coordinator"
+      "Example Title",
+      "Example Role",
+      "Example Specialist",
+      "Example Coordinator"
     ],
     "preferredIndustries": [
       "Technology",
       "Finance",
       "Healthcare",
       "Logistics",
-      "Maritime"
+      "Retail"
     ],
     "willingToRelocate": true,
     "relocationCities": "Any city in Saudi Arabia",
@@ -342,15 +342,15 @@ Phone: {{PHONE}}
       "Remote",
       "Hybrid"
     ],
-    "minimumSalary": 5000,
-    "expectedSalaryRange": "5000-8000 SAR",
+    "minimumSalary": 6000,
+    "expectedSalaryRange": "6000-9000 SAR",
     "salaryFlexible": false
   },
   
   "careerGoals": {
-    "fiveYearVision": "Reach a leadership position in HR or Operations Management, contributing to organizational growth and strategy",
+    "fiveYearVision": "Example five-year goal",
     "strengths": [
-      "Large team management (1,900+ personnel)",
+      "Team coordination",
       "Strategic planning and execution",
       "International coordination",
       "Crisis management and problem-solving",
@@ -371,15 +371,15 @@ Phone: {{PHONE}}
   
   "additionalInfo": {
     "hobbies": [
-      "Swimming",
+      "Reading",
       "Sports and fitness",
       "Professional development"
     ],
     "volunteerWork": "None currently",
     "awardsAndRecognition": [
-      "Perfect safety record across 1,900 personnel management"
+      "Example award"
     ],
-    "additionalNotes": "Seeking positions that leverage operations management and HR expertise in international or maritime sector"
+    "additionalNotes": "Example additional note"
   }
 }
 ===== END PROFILE DATA =====
@@ -407,11 +407,11 @@ Phone: {{PHONE}}
 
 ```
 Q1.1: "I have a Bachelor's degree"
-Q1.2: "Information Science"
-Q1.3: "King Saud University"
-Q1.4: "2023"
-Q1.5: "3.21"
-Q1.6: "I also have an HR diploma from 2019-2023"
+Q1.2: "Computer Science"
+Q1.3: "Example University"
+Q1.4: "2012"
+Q1.5: "3.50"
+Q1.6: "I also have a diploma from 2013-2014"
 [... answers more questions ...]
 ```
 
@@ -421,8 +421,8 @@ Q1.6: "I also have an HR diploma from 2019-2023"
 ===== START PROFILE DATA =====
 {
   "personalInfo": {
-    "firstName": "Mohammed",
-    "lastName": "Al-Namlan",
+    "firstName": "Sample",
+    "lastName": "User",
     ...
   },
   ...
